@@ -1,1 +1,1 @@
-Welcome to wiki!
+各種ドキュメント
